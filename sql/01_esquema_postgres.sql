@@ -237,32 +237,49 @@ INSERT INTO clasificacion_sbs (id_categoria, nombre, dias_min, dias_max) VALUES
 (3, 'Dudoso',     61,  120),
 (4, 'Perdida',    121, NULL);
 
+-- 1. Distritos representativos de Lima Metropolitana (Norte, Sur, Este, Centro y Moderna)
 INSERT INTO distritos (distrito, provincia, departamento) VALUES
-('Miraflores',        'Lima',     'Lima'),
-('San Isidro',        'Lima',     'Lima'),
-('San Borja',         'Lima',     'Lima'),
-('Santiago de Surco', 'Lima',     'Lima'),
-('Callao',            'Callao',   'Callao'),
-('Trujillo',          'Trujillo', 'La Libertad'),
-('Arequipa',          'Arequipa', 'Arequipa'),
-('Cusco',             'Cusco',    'Cusco'),
-('Piura',             'Piura',    'Piura'),
-('Chiclayo',          'Chiclayo', 'Lambayeque'),
-('Juliaca',           'San Roman','Puno');
+('Miraflores',             'Lima',   'Lima'), -- id 1
+('San Isidro',             'Lima',   'Lima'), -- id 2
+('San Borja',              'Lima',   'Lima'), -- id 3
+('Santiago de Surco',      'Lima',   'Lima'), -- id 4
+('La Molina',              'Lima',   'Lima'), -- id 5
+('Jesus Maria',            'Lima',   'Lima'), -- id 6
+('Lince',                  'Lima',   'Lima'), -- id 7
+('Magdalena del Mar',      'Lima',   'Lima'), -- id 8
+('Pueblo Libre',           'Lima',   'Lima'), -- id 9
+('San Miguel',             'Lima',   'Lima'), -- id 10
+('Cercado de Lima',        'Lima',   'Lima'), -- id 11
+('Los Olivos',             'Lima',   'Lima'), -- id 12
+('Independencia',          'Lima',   'Lima'), -- id 13
+('San Martin de Porres',   'Lima',   'Lima'), -- id 14
+('Comas',                  'Lima',   'Lima'), -- id 15
+('San Juan de Lurigancho', 'Lima',   'Lima'), -- id 16
+('Ate',                    'Lima',   'Lima'), -- id 17
+('Santa Anita',            'Lima',   'Lima'), -- id 18
+('Chorrillos',             'Lima',   'Lima'), -- id 19
+('San Juan de Miraflores', 'Lima',   'Lima'), -- id 20
+('Villa El Salvador',      'Lima',   'Lima'), -- id 21
+('Villa Maria del Triunfo','Lima',   'Lima'), -- id 22
+('Callao',                 'Callao', 'Callao'); -- id 23
 
--- Mismo orden que tu v1: Juliaca queda con id_sucursal = 11
+-- 2. Sucursales / Agencias ubicadas en zonas comerciales clave de Lima
 INSERT INTO sucursales (nombre, id_distrito) VALUES
-('Sucursal Miraflores', 1),
-('Sucursal San Isidro', 2),
-('Sucursal San Borja',  3),
-('Sucursal Surco',      4),
-('Sucursal Callao',     5),
-('Sucursal Trujillo',   6),
-('Sucursal Arequipa',   7),
-('Sucursal Cusco',      8),
-('Sucursal Piura',      9),
-('Sucursal Chiclayo',   10),
-('Sucursal Juliaca',    11);
+('Agencia Larco - Miraflores',        1),
+('Agencia Centro Financiero - S. Isidro', 2),
+('Agencia Aviacion - San Borja',      3),
+('Agencia Caminos del Inca - Surco',  4),
+('Agencia La Fontana - La Molina',    5),
+('Agencia Salaverry - Jesus Maria',   6),
+('Agencia Plaza San Miguel',          10),
+('Agencia Jiron de la Union - Centro',11),
+('Agencia MegaPlaza - Independencia', 13),
+('Agencia Carlos Izaguirre - Olivos', 12),
+('Agencia Proceres - SJL',            16),
+('Agencia Puruchuco - Ate',           17),
+('Agencia Plaza Lima Sur - Chorrillos', 19),
+('Agencia Mall del Sur - SJM',        20),
+('Agencia Minka - Callao',            23);
 
 -- Ocupaciones normalizadas (sin genero: "Ingeniero/Ingeniera" -> "Ingenieria")
 INSERT INTO ocupaciones (nombre, categoria) VALUES
